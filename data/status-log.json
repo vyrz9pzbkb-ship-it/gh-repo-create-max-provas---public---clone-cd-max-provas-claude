@@ -1,14 +1,14 @@
 {
-  "data": "2026-11-25",
-  "geradoEm": "2026-11-25T16:55:57Z",
+  "data": "2026-11-28",
+  "geradoEm": "2026-11-28T15:12:45Z",
   "mudancas": [
     {
-      "id": "philadelphia-marathon-2027",
-      "pais": "us",
-      "prova": "TIAA Philadelphia Marathon",
-      "de": null,
-      "para": "nao_verificado",
-      "motivo": "Ambíguo (aberta + aguardando): “2027 REGISTRATION NOW OPEN!” / “View Photos (2026) - Coming Soon!”"
+      "id": "firenze-marathon-2026",
+      "pais": "it",
+      "prova": "Estra Firenze Marathon",
+      "de": "nao_verificado",
+      "para": "esgotada",
+      "motivo": "42nd ESTRA Firenze Marathon SOLD OUT"
     }
   ]
 }
