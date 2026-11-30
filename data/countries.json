@@ -53,7 +53,7 @@
     "pais": "Itália",
     "continente": "Europa",
     "bandeira": "🇮🇹",
-    "provas": 8
+    "provas": 9
   },
   {
     "codigo": "nl",
@@ -74,7 +74,7 @@
     "pais": "Portugal",
     "continente": "Europa",
     "bandeira": "🇵🇹",
-    "provas": 14
+    "provas": 15
   },
   {
     "codigo": "gb",
@@ -109,7 +109,7 @@
     "pais": "Brasil",
     "continente": "América do Sul",
     "bandeira": "🇧🇷",
-    "provas": 8
+    "provas": 9
   },
   {
     "codigo": "cl",
@@ -123,7 +123,7 @@
     "pais": "Colômbia",
     "continente": "América do Sul",
     "bandeira": "🇨🇴",
-    "provas": 1
+    "provas": 2
   },
   {
     "codigo": "ec",

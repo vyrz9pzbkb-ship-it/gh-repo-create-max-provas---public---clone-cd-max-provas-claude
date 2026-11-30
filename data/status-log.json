@@ -1,14 +1,70 @@
 {
-  "data": "2026-11-28",
-  "geradoEm": "2026-11-28T15:12:45Z",
+  "data": "2026-11-30",
+  "geradoEm": "2026-11-30T18:38:40Z",
   "mudancas": [
     {
-      "id": "firenze-marathon-2026",
+      "id": "challenge-florianopolis-2027",
+      "pais": "br",
+      "prova": "Challenge Florianópolis",
+      "de": "edição de 2026-11-29 (Histórico)",
+      "para": "próxima edição a anunciar",
+      "motivo": "A data da prova já passou"
+    },
+    {
+      "id": "challenge-florianopolis-2027",
+      "pais": "br",
+      "prova": "Challenge Florianópolis",
+      "de": null,
+      "para": "aberta",
+      "motivo": "[botão] SIGN UP"
+    },
+    {
+      "id": "ugfws-colombia-2027",
+      "pais": "co",
+      "prova": "Granfondo Colombia",
+      "de": "edição de 2026-11-29 (Histórico)",
+      "para": "próxima edição a anunciar",
+      "motivo": "A data da prova já passou"
+    },
+    {
+      "id": "firenze-marathon-2027",
       "pais": "it",
       "prova": "Estra Firenze Marathon",
-      "de": "nao_verificado",
+      "de": "edição de 2026-11-29 (Histórico)",
+      "para": "próxima edição a anunciar",
+      "motivo": "A data da prova já passou"
+    },
+    {
+      "id": "firenze-marathon-2027",
+      "pais": "it",
+      "prova": "Estra Firenze Marathon",
+      "de": null,
       "para": "esgotada",
       "motivo": "42nd ESTRA Firenze Marathon SOLD OUT"
+    },
+    {
+      "id": "descobrimentos-2027",
+      "pais": "pt",
+      "prova": "Meia Maratona dos Descobrimentos",
+      "de": "edição de 2026-11-29 (Histórico)",
+      "para": "próxima edição a anunciar",
+      "motivo": "A data da prova já passou"
+    },
+    {
+      "id": "maratona-lisboa-2027",
+      "pais": "pt",
+      "prova": "EDP Maratona de Lisboa",
+      "de": "aberta",
+      "para": "nao_verificado",
+      "motivo": "Nenhuma palavra-chave de inscrição encontrada na página"
+    },
+    {
+      "id": "descobrimentos-2027",
+      "pais": "pt",
+      "prova": "Meia Maratona dos Descobrimentos",
+      "de": null,
+      "para": "esgotada",
+      "motivo": "- INSCRIÇÕES 2026 ESGOTADAS !"
     }
   ]
 }
