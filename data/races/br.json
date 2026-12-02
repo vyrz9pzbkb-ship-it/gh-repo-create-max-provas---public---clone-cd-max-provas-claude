@@ -49,7 +49,7 @@
     "urlOficial": "https://www.yescom.com.br/meiasp/2027/index.asp",
     "urlInscricao": "https://www.yescom.com.br/meiasp/2027/index.asp",
     "fonte": "https://www.yescom.com.br/meiasp/2027/img/Regulamento_20aMeiaMaratonaIntldeSP2027_atualizadoem_05-10-2026.pdf",
-    "verificadoEm": "2026-11-30T18:38:40Z"
+    "verificadoEm": "2026-12-02T01:31:44Z"
   },
   {
     "id": "maratona-sp-2027",
@@ -66,7 +66,7 @@
     "urlOficial": "https://www.yescom.com.br/maratonasp/2027/index.asp",
     "urlInscricao": "https://www.yescom.com.br/maratonasp/2027/index.asp",
     "fonte": "https://www.yescom.com.br/maratonasp/2027/img/Regulamento_31aMaratonaSP2027_atualizadoem05-10-2026.pdf",
-    "verificadoEm": "2026-11-30T18:38:40Z"
+    "verificadoEm": "2026-12-02T01:31:44Z"
   },
   {
     "id": "meia-maratona-rio-2027",
@@ -77,14 +77,13 @@
     "data": "2027-05-29",
     "dataConfirmada": true,
     "distancia": "21,1 km",
-    "statusInscricao": "nao_verificado",
-    "statusMotivo": "Status da pesquisa manual de 30/10/2026",
-    "falhaDesde": "2026-10-31",
-    "falhaMotivo": "Nenhuma palavra-chave de inscrição encontrada na página",
+    "statusInscricao": "esgotada",
+    "statusMotivo": "Estrangeiros | Foreigners - 16/11 - SOLD OUT",
+    "ultimoStatusVerificado": "esgotada",
     "urlOficial": "https://maratonadorio.com.br/pt/corrida/21k-2027",
     "urlInscricao": "https://maratonadorio.com.br/pt/corrida/21k-2027",
     "fonte": "https://static.maratonadorio.com.br/media/upload/documento/a74b987c047b40a88a20461744586bd6.pdf",
-    "verificadoEm": "2026-10-30"
+    "verificadoEm": "2026-12-02T01:31:44Z"
   },
   {
     "id": "maratona-rio-2027",
@@ -95,13 +94,13 @@
     "data": "2027-05-30",
     "dataConfirmada": true,
     "distancia": "42,195 km",
-    "statusInscricao": "aberta",
-    "statusMotivo": "[botão] INSCREVA-SE AQUI.",
-    "ultimoStatusVerificado": "aberta",
+    "statusInscricao": "esgotada",
+    "statusMotivo": "Estrangeiros | Foreigners - 18/09 - ESGOTADO | SOLD OUT",
+    "ultimoStatusVerificado": "esgotada",
     "urlOficial": "https://maratonadorio.com.br/pt/corrida/42k-2027",
     "urlInscricao": "https://maratonadorio.com.br/pt/corrida/42k-2027",
     "fonte": "https://static.maratonadorio.com.br/media/upload/documento/a74b987c047b40a88a20461744586bd6.pdf",
-    "verificadoEm": "2026-11-30T18:38:40Z"
+    "verificadoEm": "2026-12-02T01:31:44Z"
   },
   {
     "id": "travessia-mar-grande-salvador",
@@ -151,7 +150,7 @@
     "urlOficial": "https://www.challenge-family.com/challenge-family/races/challenge-florianopolis/",
     "urlInscricao": "https://www.challenge-family.com/challenge-family/races/challenge-florianopolis/",
     "fonte": null,
-    "verificadoEm": "2026-11-30T18:38:40Z",
+    "verificadoEm": "2026-12-02T01:31:44Z",
     "edicaoAnterior": "challenge-florianopolis-2026"
   }
 ]

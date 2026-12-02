@@ -53,7 +53,7 @@
     "urlOficial": "https://www.saosilvestredelisboa.com/site/?ln=pt",
     "urlInscricao": "https://www.saosilvestredelisboa.com/site/?local=registration",
     "fonte": "https://www.saosilvestredelisboa.com/site/?local=regulations",
-    "verificadoEm": "2026-11-30T18:38:40Z",
+    "verificadoEm": "2026-12-02T01:31:44Z",
     "objetivoTempo": null,
     "resultado": null
   },
@@ -73,7 +73,7 @@
     "urlOficial": "https://www.meiamaratonadecascais.pt/site/?ln=pt",
     "urlInscricao": "https://www.meiamaratonadecascais.pt/site/?ln=pt",
     "fonte": "https://www.meiamaratonadecascais.pt/site/?ln=en",
-    "verificadoEm": "2026-11-30T18:38:40Z",
+    "verificadoEm": "2026-12-02T01:31:44Z",
     "objetivoTempo": null,
     "resultado": null
   },
@@ -112,7 +112,7 @@
     "urlOficial": "https://www.setubaltriathlon.pt/site/?ln=pt",
     "urlInscricao": "https://www.setubaltriathlon.pt/site/?ln=pt",
     "fonte": "https://www.setubaltriathlon.pt/site/?ln=en",
-    "verificadoEm": "2026-11-30T18:38:40Z",
+    "verificadoEm": "2026-12-02T01:31:44Z",
     "objetivoTempo": null,
     "resultado": null
   },
@@ -191,7 +191,7 @@
     "urlOficial": "https://atriatlocaminha.pt/triatlo-longo-caminha/",
     "urlInscricao": "https://atriatlocaminha.pt/triatlo-longo-caminha/",
     "fonte": "https://atriatlocaminha.pt/triatlo-longo-caminha/",
-    "verificadoEm": "2026-11-30T18:38:40Z",
+    "verificadoEm": "2026-12-02T01:31:44Z",
     "objetivoTempo": null,
     "resultado": null
   },
@@ -272,7 +272,7 @@
     "verificadoEm": "2026-11-09",
     "edicaoAnterior": "maratona-porto-2026",
     "falhaDesde": "2026-11-09",
-    "falhaMotivo": "Erro HTTP 403"
+    "falhaMotivo": "Erro HTTP 404"
   },
   {
     "id": "descobrimentos-2027",
@@ -290,7 +290,7 @@
     "urlOficial": "https://www.discoveries-half-marathon.com/pt/home.html",
     "urlInscricao": "https://www.discoveries-half-marathon.com/pt/inscricoes.html",
     "fonte": null,
-    "verificadoEm": "2026-11-30T18:38:40Z",
+    "verificadoEm": "2026-12-02T01:31:44Z",
     "edicaoAnterior": "descobrimentos"
   }
 ]

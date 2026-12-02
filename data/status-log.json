@@ -1,70 +1,38 @@
 {
-  "data": "2026-11-30",
-  "geradoEm": "2026-11-30T18:38:40Z",
+  "data": "2026-12-02",
+  "geradoEm": "2026-12-02T01:31:44Z",
   "mudancas": [
     {
-      "id": "challenge-florianopolis-2027",
+      "id": "meia-maratona-rio-2027",
       "pais": "br",
-      "prova": "Challenge Florianópolis",
-      "de": "edição de 2026-11-29 (Histórico)",
-      "para": "próxima edição a anunciar",
-      "motivo": "A data da prova já passou"
+      "prova": "Maratona do Rio — Meia Maratona (21K)",
+      "de": "nao_verificado",
+      "para": "esgotada",
+      "motivo": "Estrangeiros | Foreigners - 16/11 - SOLD OUT"
     },
     {
-      "id": "challenge-florianopolis-2027",
+      "id": "maratona-rio-2027",
       "pais": "br",
-      "prova": "Challenge Florianópolis",
-      "de": null,
-      "para": "aberta",
-      "motivo": "[botão] SIGN UP"
+      "prova": "Maratona do Rio (42K)",
+      "de": "aberta",
+      "para": "esgotada",
+      "motivo": "Estrangeiros | Foreigners - 18/09 - ESGOTADO | SOLD OUT"
     },
     {
       "id": "ugfws-colombia-2027",
       "pais": "co",
       "prova": "Granfondo Colombia",
-      "de": "edição de 2026-11-29 (Histórico)",
-      "para": "próxima edição a anunciar",
-      "motivo": "A data da prova já passou"
-    },
-    {
-      "id": "firenze-marathon-2027",
-      "pais": "it",
-      "prova": "Estra Firenze Marathon",
-      "de": "edição de 2026-11-29 (Histórico)",
-      "para": "próxima edição a anunciar",
-      "motivo": "A data da prova já passou"
-    },
-    {
-      "id": "firenze-marathon-2027",
-      "pais": "it",
-      "prova": "Estra Firenze Marathon",
       "de": null,
-      "para": "esgotada",
-      "motivo": "42nd ESTRA Firenze Marathon SOLD OUT"
-    },
-    {
-      "id": "descobrimentos-2027",
-      "pais": "pt",
-      "prova": "Meia Maratona dos Descobrimentos",
-      "de": "edição de 2026-11-29 (Histórico)",
-      "para": "próxima edição a anunciar",
-      "motivo": "A data da prova já passou"
-    },
-    {
-      "id": "maratona-lisboa-2027",
-      "pais": "pt",
-      "prova": "EDP Maratona de Lisboa",
-      "de": "aberta",
       "para": "nao_verificado",
       "motivo": "Nenhuma palavra-chave de inscrição encontrada na página"
     },
     {
-      "id": "descobrimentos-2027",
-      "pais": "pt",
-      "prova": "Meia Maratona dos Descobrimentos",
-      "de": null,
-      "para": "esgotada",
-      "motivo": "- INSCRIÇÕES 2026 ESGOTADAS !"
+      "id": "marato-barcelona-2027",
+      "pais": "es",
+      "prova": "Zurich Marató Barcelona",
+      "de": "aberta",
+      "para": "nao_verificado",
+      "motivo": "Ambíguo (esgotada + aberta): “DORSALES AGOTADOS” / “Inscripciones abiertas de la Zurich Marató de B…"
     }
   ]
 }
