@@ -1,38 +1,14 @@
 {
-  "data": "2026-12-02",
-  "geradoEm": "2026-12-02T01:31:44Z",
+  "data": "2026-12-04",
+  "geradoEm": "2026-12-04T14:28:51Z",
   "mudancas": [
     {
-      "id": "meia-maratona-rio-2027",
-      "pais": "br",
-      "prova": "Maratona do Rio — Meia Maratona (21K)",
-      "de": "nao_verificado",
-      "para": "esgotada",
-      "motivo": "Estrangeiros | Foreigners - 16/11 - SOLD OUT"
-    },
-    {
-      "id": "maratona-rio-2027",
-      "pais": "br",
-      "prova": "Maratona do Rio (42K)",
-      "de": "aberta",
-      "para": "esgotada",
-      "motivo": "Estrangeiros | Foreigners - 18/09 - ESGOTADO | SOLD OUT"
-    },
-    {
-      "id": "ugfws-colombia-2027",
-      "pais": "co",
-      "prova": "Granfondo Colombia",
-      "de": null,
+      "id": "firenze-marathon-2027",
+      "pais": "it",
+      "prova": "Estra Firenze Marathon",
+      "de": "esgotada",
       "para": "nao_verificado",
-      "motivo": "Nenhuma palavra-chave de inscrição encontrada na página"
-    },
-    {
-      "id": "marato-barcelona-2027",
-      "pais": "es",
-      "prova": "Zurich Marató Barcelona",
-      "de": "aberta",
-      "para": "nao_verificado",
-      "motivo": "Ambíguo (esgotada + aberta): “DORSALES AGOTADOS” / “Inscripciones abiertas de la Zurich Marató de B…"
+      "motivo": "Ambíguo (esgotada + aberta): “WAITING LIST OPEN” / “REGISTER NOW”"
     }
   ]
 }
