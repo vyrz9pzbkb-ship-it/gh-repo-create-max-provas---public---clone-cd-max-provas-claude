@@ -49,7 +49,7 @@
     "urlOficial": "https://t100triathlon.com/triathlon-world-tour/",
     "urlInscricao": "https://t100triathlon.com/triathlon-world-tour/",
     "fonte": "https://t100triathlon.com/media-releases/triathlon-world-tour-announces-31-more-races-for-2027/",
-    "verificadoEm": "2026-12-04T14:28:51Z"
+    "verificadoEm": "2026-12-07T18:42:57Z"
   },
   {
     "id": "etape-du-tour-2027",
@@ -102,7 +102,7 @@
     "urlOficial": "https://www.challenge-family.com/challenge-family/races/",
     "urlInscricao": "https://www.challenge-family.com/challenge-family/races/",
     "fonte": "https://www.challenge-family.com/race-promo/",
-    "verificadoEm": "2026-12-04T14:28:51Z"
+    "verificadoEm": "2026-12-07T18:42:57Z"
   },
   {
     "id": "marathon-paris-2027",
@@ -153,5 +153,23 @@
     "edicaoAnterior": "marathon-nice-cannes-2026",
     "falhaDesde": "2026-11-14",
     "falhaMotivo": "Ambíguo (esgotada + aguardando): “Chaque année, l'événement est SOLD OUT plus de 6 mois avant ! Rés…"
+  },
+  {
+    "id": "ugfws-guadeloupe-2027",
+    "nome": "Granfondo La Guadeloupe",
+    "local": "Guadalupe (território francês)",
+    "modalidade": "Ciclismo",
+    "serie": "UCI Gran Fondo World Series",
+    "data": null,
+    "dataConfirmada": false,
+    "distancia": null,
+    "statusInscricao": null,
+    "urlOficial": "https://ucigranfondoworldseries.com/en/calendar/",
+    "urlInscricao": "https://ucigranfondoworldseries.com/en/calendar/",
+    "fonte": null,
+    "verificadoEm": "2026-12-07",
+    "edicaoAnterior": "ugfws-guadeloupe-2026",
+    "falhaDesde": "2026-12-07",
+    "falhaMotivo": "Nenhuma palavra-chave de inscrição encontrada na página"
   }
 ]

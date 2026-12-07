@@ -1,14 +1,30 @@
 {
-  "data": "2026-12-04",
-  "geradoEm": "2026-12-04T14:28:51Z",
+  "data": "2026-12-07",
+  "geradoEm": "2026-12-07T18:42:57Z",
   "mudancas": [
     {
-      "id": "firenze-marathon-2027",
-      "pais": "it",
-      "prova": "Estra Firenze Marathon",
-      "de": "esgotada",
-      "para": "nao_verificado",
-      "motivo": "Ambíguo (esgotada + aberta): “WAITING LIST OPEN” / “REGISTER NOW”"
+      "id": "maraton-valencia-2027",
+      "pais": "es",
+      "prova": "Maratón Valencia Trinidad Alfonso Zurich",
+      "de": "edição de 2026-12-06 (Histórico)",
+      "para": "próxima edição a anunciar",
+      "motivo": "A data da prova já passou"
+    },
+    {
+      "id": "maraton-valencia-2027",
+      "pais": "es",
+      "prova": "Maratón Valencia Trinidad Alfonso Zurich",
+      "de": null,
+      "para": "esgotada",
+      "motivo": "[botão] FAQ Waiting list"
+    },
+    {
+      "id": "ugfws-guadeloupe-2027",
+      "pais": "fr",
+      "prova": "Granfondo La Guadeloupe",
+      "de": "edição de 2026-12-06 (Histórico)",
+      "para": "próxima edição a anunciar",
+      "motivo": "A data da prova já passou"
     }
   ]
 }
