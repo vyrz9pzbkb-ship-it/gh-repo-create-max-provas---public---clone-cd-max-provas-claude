@@ -1,30 +1,30 @@
 {
-  "data": "2026-12-07",
-  "geradoEm": "2026-12-07T18:42:57Z",
+  "data": "2026-12-09",
+  "geradoEm": "2026-12-09T20:09:57Z",
   "mudancas": [
-    {
-      "id": "maraton-valencia-2027",
-      "pais": "es",
-      "prova": "Maratón Valencia Trinidad Alfonso Zurich",
-      "de": "edição de 2026-12-06 (Histórico)",
-      "para": "próxima edição a anunciar",
-      "motivo": "A data da prova já passou"
-    },
-    {
-      "id": "maraton-valencia-2027",
-      "pais": "es",
-      "prova": "Maratón Valencia Trinidad Alfonso Zurich",
-      "de": null,
-      "para": "esgotada",
-      "motivo": "[botão] FAQ Waiting list"
-    },
     {
       "id": "ugfws-guadeloupe-2027",
       "pais": "fr",
       "prova": "Granfondo La Guadeloupe",
-      "de": "edição de 2026-12-06 (Histórico)",
-      "para": "próxima edição a anunciar",
-      "motivo": "A data da prova já passou"
+      "de": null,
+      "para": "nao_verificado",
+      "motivo": "Nenhuma palavra-chave de inscrição encontrada na página"
+    },
+    {
+      "id": "big-half-2027",
+      "pais": "gb",
+      "prova": "The Big Half",
+      "de": "aberta",
+      "para": "aguardando",
+      "motivo": "Coming Soon"
+    },
+    {
+      "id": "chicago-marathon-2027",
+      "pais": "us",
+      "prova": "Bank of America Chicago Marathon",
+      "de": "esgotada",
+      "para": "nao_verificado",
+      "motivo": "Página de verificação/captcha — não foi possível ler o estado"
     }
   ]
 }
