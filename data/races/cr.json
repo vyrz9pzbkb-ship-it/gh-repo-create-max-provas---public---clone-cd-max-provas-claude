@@ -16,5 +16,23 @@
     "urlInscricao": "https://oceanmanswim.com/",
     "fonte": "https://oceanmanswim.com/temporadas/2026/",
     "verificadoEm": "2026-10-30"
+  },
+  {
+    "id": "oceanman-guanacaste-2027",
+    "nome": "OCEANMAN Guanacaste",
+    "local": "Guanacaste",
+    "modalidade": "Natação",
+    "serie": "Oceanman",
+    "data": null,
+    "dataConfirmada": false,
+    "distancia": "Evento de 11 a 13/12 (outra página indica 12–13/12)",
+    "statusInscricao": null,
+    "urlOficial": "https://oceanmanswim.com/temporadas/2026/",
+    "urlInscricao": "https://oceanmanswim.com/",
+    "fonte": null,
+    "verificadoEm": "2026-12-12",
+    "edicaoAnterior": "oceanman-guanacaste-2026",
+    "falhaDesde": "2026-12-12",
+    "falhaMotivo": "Nenhuma palavra-chave de inscrição encontrada na página"
   }
 ]

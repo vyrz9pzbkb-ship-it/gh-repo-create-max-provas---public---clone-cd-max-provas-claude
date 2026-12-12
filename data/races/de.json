@@ -14,7 +14,7 @@
     "urlOficial": "https://www.generali-berliner-halbmarathon.de/",
     "urlInscricao": "https://www.generali-berliner-halbmarathon.de/",
     "fonte": "https://www.generali-berliner-halbmarathon.de/en/registration/registration-information",
-    "verificadoEm": "2026-12-09T20:09:57Z"
+    "verificadoEm": "2026-12-12T21:44:42Z"
   },
   {
     "id": "marathon-hamburg-2027",
@@ -31,7 +31,9 @@
     "urlOficial": "https://haspa-marathon-hamburg.de/",
     "urlInscricao": "https://haspa-marathon-hamburg.de/",
     "fonte": "https://haspa-marathon-hamburg.de/haspa-marathon/",
-    "verificadoEm": "2026-12-09T20:09:57Z"
+    "verificadoEm": "2026-12-09T20:09:57Z",
+    "falhaDesde": "2026-12-12",
+    "falhaMotivo": "Erro: page.goto: net::ERR_CONNECTION_REFUSED at https://haspa-marathon-hamburg.de/"
   },
   {
     "id": "challenge-roth-2027",
@@ -48,7 +50,7 @@
     "urlOficial": "https://www.challenge-family.com/challenge-family/races/challenge-roth/",
     "urlInscricao": "https://www.challenge-family.com/challenge-family/races/challenge-roth/",
     "fonte": "https://www.challenge-family.com/race-promo/",
-    "verificadoEm": "2026-12-09T20:09:57Z"
+    "verificadoEm": "2026-12-12T21:44:42Z"
   },
   {
     "id": "berlin-marathon-2027",
@@ -80,7 +82,7 @@
     "statusInscricao": "nao_verificado",
     "statusMotivo": null,
     "falhaDesde": "2026-10-31",
-    "falhaMotivo": "Erro HTTP 403",
+    "falhaMotivo": "Nenhuma palavra-chave de inscrição encontrada na página",
     "urlOficial": "https://frankfurt.de/themen/sport/sportevents/frankfurt-marathon",
     "urlInscricao": "https://frankfurt.de/themen/sport/sportevents/frankfurt-marathon",
     "fonte": "https://frankfurt.de/themen/sport/sportevents/frankfurt-marathon",
