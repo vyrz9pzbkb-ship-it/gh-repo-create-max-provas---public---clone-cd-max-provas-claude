@@ -1,14 +1,38 @@
 {
-  "data": "2026-12-12",
-  "geradoEm": "2026-12-12T21:44:42Z",
+  "data": "2026-12-15",
+  "geradoEm": "2026-12-15T00:52:30Z",
   "mudancas": [
     {
       "id": "oceanman-guanacaste-2027",
       "pais": "cr",
       "prova": "OCEANMAN Guanacaste",
-      "de": "edição de 2026-12-11 (Histórico)",
+      "de": null,
+      "para": "nao_verificado",
+      "motivo": "Nenhuma palavra-chave de inscrição encontrada na página"
+    },
+    {
+      "id": "honolulu-marathon-2027",
+      "pais": "us",
+      "prova": "JAL Honolulu Marathon",
+      "de": "edição de 2026-12-13 (Histórico)",
       "para": "próxima edição a anunciar",
       "motivo": "A data da prova já passou"
+    },
+    {
+      "id": "la-marathon-2027",
+      "pais": "us",
+      "prova": "ASICS Los Angeles Marathon",
+      "de": "aberta",
+      "para": "nao_verificado",
+      "motivo": "Página de verificação/captcha — não foi possível ler o estado"
+    },
+    {
+      "id": "honolulu-marathon-2027",
+      "pais": "us",
+      "prova": "JAL Honolulu Marathon",
+      "de": null,
+      "para": "aberta",
+      "motivo": "[botão] ENTER NOW"
     }
   ]
 }
