@@ -62,15 +62,13 @@
     "data": "2027-03-07",
     "dataConfirmada": true,
     "distancia": "42,195 km",
-    "statusInscricao": "nao_verificado",
+    "statusInscricao": "aberta",
     "statusMotivo": "[botão] Register",
     "ultimoStatusVerificado": "aberta",
     "urlOficial": "https://www.lamarathon.com/",
     "urlInscricao": "https://www.lamarathon.com/",
     "fonte": "https://www.lamarathon.com/",
-    "verificadoEm": "2026-12-09T20:09:57Z",
-    "falhaDesde": "2026-12-12",
-    "falhaMotivo": "Página de verificação/captcha — não foi possível ler o estado"
+    "verificadoEm": "2026-12-16T01:59:56Z"
   },
   {
     "id": "nyc-half-2027",
@@ -123,7 +121,7 @@
     "urlOficial": "https://t100triathlon.com/triathlon-world-tour/",
     "urlInscricao": "https://t100triathlon.com/triathlon-world-tour/",
     "fonte": "https://t100triathlon.com/media-releases/pto-and-world-triathlon-launch-triathlon-world-tour/",
-    "verificadoEm": "2026-12-15T00:52:30Z"
+    "verificadoEm": "2026-12-16T01:59:56Z"
   },
   {
     "id": "chicago-marathon-2027",
@@ -178,7 +176,7 @@
     "urlOficial": "https://www.nyrr.org/tcsnycmarathon",
     "urlInscricao": "https://www.nyrr.org/tcsnycmarathon",
     "fonte": null,
-    "verificadoEm": "2026-12-15T00:52:30Z",
+    "verificadoEm": "2026-12-16T01:59:56Z",
     "edicaoAnterior": "nyc-marathon-2026"
   },
   {
@@ -214,7 +212,7 @@
     "urlOficial": "https://www.honolulumarathon.org/",
     "urlInscricao": "https://www.honolulumarathon.org/",
     "fonte": null,
-    "verificadoEm": "2026-12-15T00:52:30Z",
+    "verificadoEm": "2026-12-16T01:59:56Z",
     "edicaoAnterior": "honolulu-marathon-2026"
   }
 ]
