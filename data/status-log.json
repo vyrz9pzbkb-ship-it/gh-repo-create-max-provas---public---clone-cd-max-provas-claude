@@ -1,14 +1,14 @@
 {
-  "data": "2026-12-16",
-  "geradoEm": "2026-12-16T01:59:56Z",
+  "data": "2026-12-17",
+  "geradoEm": "2026-12-17T12:34:56Z",
   "mudancas": [
     {
-      "id": "la-marathon-2027",
+      "id": "philadelphia-marathon-2027",
       "pais": "us",
-      "prova": "ASICS Los Angeles Marathon",
+      "prova": "TIAA Philadelphia Marathon",
       "de": "nao_verificado",
       "para": "aberta",
-      "motivo": "[botão] Register"
+      "motivo": "[botão] REGISTRATION OPEN (2027)"
     }
   ]
 }
