@@ -49,7 +49,25 @@
     "urlOficial": "https://www.challenge-family.com/challenge-family/races/challenge-xiamen/",
     "urlInscricao": "https://www.challenge-family.com/challenge-family/races/challenge-xiamen/",
     "fonte": null,
-    "verificadoEm": "2026-12-17T12:34:56Z",
+    "verificadoEm": "2026-12-19T11:38:02Z",
     "edicaoAnterior": "challenge-xiamen-2026"
+  },
+  {
+    "id": "ugfws-hainan-2027",
+    "nome": "UCI Gran Fondo Hainan",
+    "local": "Hainan",
+    "modalidade": "Ciclismo",
+    "serie": "UCI Gran Fondo World Series",
+    "data": null,
+    "dataConfirmada": false,
+    "distancia": "Evento de 18 a 20/12",
+    "statusInscricao": null,
+    "urlOficial": "https://ucigranfondoworldseries.com/en/hainan-2026/",
+    "urlInscricao": "https://ucigranfondoworldseries.com/en/hainan-2026/",
+    "fonte": null,
+    "verificadoEm": "2026-12-19",
+    "edicaoAnterior": "ugfws-hainan-2026",
+    "falhaDesde": "2026-12-19",
+    "falhaMotivo": "Nenhuma palavra-chave de inscrição encontrada na página"
   }
 ]

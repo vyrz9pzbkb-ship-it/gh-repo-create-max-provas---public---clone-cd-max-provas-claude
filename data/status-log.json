@@ -1,14 +1,14 @@
 {
-  "data": "2026-12-17",
-  "geradoEm": "2026-12-17T12:34:56Z",
+  "data": "2026-12-19",
+  "geradoEm": "2026-12-19T11:38:02Z",
   "mudancas": [
     {
-      "id": "philadelphia-marathon-2027",
-      "pais": "us",
-      "prova": "TIAA Philadelphia Marathon",
-      "de": "nao_verificado",
-      "para": "aberta",
-      "motivo": "[botão] REGISTRATION OPEN (2027)"
+      "id": "ugfws-hainan-2027",
+      "pais": "cn",
+      "prova": "UCI Gran Fondo Hainan",
+      "de": "edição de 2026-12-18 (Histórico)",
+      "para": "próxima edição a anunciar",
+      "motivo": "A data da prova já passou"
     }
   ]
 }

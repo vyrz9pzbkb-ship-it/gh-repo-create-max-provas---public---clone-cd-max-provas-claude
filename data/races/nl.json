@@ -14,7 +14,7 @@
     "urlOficial": "https://nnmarathonrotterdam.nl/en/register/",
     "urlInscricao": "https://nnmarathonrotterdam.nl/en/register/",
     "fonte": "https://nnmarathonrotterdam.nl/en/register/",
-    "verificadoEm": "2026-12-17T12:34:56Z"
+    "verificadoEm": "2026-12-19T11:38:02Z"
   },
   {
     "id": "marathon-rotterdam-2027",
@@ -50,7 +50,7 @@
     "urlOficial": "https://www.challenge-family.com/challenge-family/races/",
     "urlInscricao": "https://www.challenge-family.com/challenge-family/races/",
     "fonte": "https://www.challenge-family.com/race-promo/",
-    "verificadoEm": "2026-12-17T12:34:56Z"
+    "verificadoEm": "2026-12-19T11:38:02Z"
   },
   {
     "id": "marathon-amsterdam-2027",
@@ -64,7 +64,7 @@
     "statusInscricao": "nao_verificado",
     "statusMotivo": "Status da pesquisa manual de 30/10/2026",
     "falhaDesde": "2026-10-31",
-    "falhaMotivo": "Nenhuma palavra-chave de inscrição encontrada na página",
+    "falhaMotivo": "Ambíguo (esgotada + aberta): “SOLD OUT” / “REGISTER NOW”",
     "urlOficial": "https://www.tcsamsterdammarathon.nl/",
     "urlInscricao": "https://www.tcsamsterdammarathon.nl/inschrijven",
     "fonte": "https://www.tcsamsterdammarathon.nl/programma",
